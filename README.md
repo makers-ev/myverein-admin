@@ -204,7 +204,7 @@ of 3001).
 `NEXT_PUBLIC_*` values are inlined into the client bundle **at build time**,
 and `.dockerignore` excludes `.env`, so `Dockerfile.admin` declares them as
 `ARG`s with the production values as defaults (backend
-`https://api.myverein.lpj.app`, website `https://myverein.lpj.app`, branding
+`https://api.myverein.space`, website `https://myverein.space`, branding
 as in `.env.example`). A plain
 `docker build --network=host -f Dockerfile.admin -t registry.lpj.app/myverein/admin:<tag> .`
 is enough; override one with `--build-arg NAME=value` (e.g. staging). Keep the

@@ -20,8 +20,8 @@ COPY . .
 # -t registry.lpj.app/myverein/admin:<tag> .` is enough. Override one with
 # `--build-arg NAME=value` (e.g. for staging). Keep in sync with .env.example.
 # Never leave one empty: "" would override the defaults in src/config/site.ts.
-ARG NEXT_PUBLIC_BACKEND_URL=https://api.myverein.lpj.app
-ARG NEXT_PUBLIC_WEBSITE_URL=https://myverein.lpj.app
+ARG NEXT_PUBLIC_BACKEND_URL=https://api.myverein.space
+ARG NEXT_PUBLIC_WEBSITE_URL=https://myverein.space
 ARG NEXT_PUBLIC_APP_NAME=Admin
 ARG NEXT_PUBLIC_LOGO_SRC=/logo.svg
 ARG NEXT_PUBLIC_APP_TAGLINE="User & access management"
