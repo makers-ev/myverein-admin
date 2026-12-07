@@ -76,6 +76,7 @@ _template_better-auth-admin/
 │   │       │   └── [id]/              # detail + RegistrationReview.tsx (documents, slug, approve/request-info/reject)
 │   │       ├── queue/                # job queue overview (page, RetryJobButton, loading, error)
 │   │       ├── dpa/                  # AV-Vertrag versions + club acceptance (page, new/, [id]/, DpaForm)
+│   │       ├── clubs/                # club list + [id] detail (ClubSuspension, PlanEditor)
 │   │       ├── retention-runs/       # read-only retention run log (page, loading, error)
 │   │       └── settings/               # the SIGNED-IN admin's own account (password, 2FA)
 │   └── proxy.ts                     # CSP + host-header validation, runs before every request
@@ -90,14 +91,15 @@ _template_better-auth-admin/
 | Route | Access | Content |
 |---|---|---|
 | `/login` | public | Sign in, with 2FA follow-up. No sign-up. |
-| `/dashboard` | admin only | Account counts (total/admins/banned) + a separate "Vereine" section with the club count and the open club registrations (both from backend `GET /admin/club-stats`, "–" on error; the cards link to `/clubs` and `/club-registrations`) + Active/New/Retained/Reactivated KPI cards with %-change, filterable by interval (daily/weekly) and period (7/30/90 days), a stacked activity bar chart, and a CSV export of everything currently shown |
+| `/dashboard` | admin only | Account counts (total/admins/banned) + a separate "Vereine" section with the club count and the open club registrations (both from backend `GET /admin/club-stats`, "–" on error; the cards link to `/clubs` and `/club-registrations`) + a push-notification delivery card (sent/failed/pending-overdue/delivery rate over the last 7 days, from `GET /admin/push-stats`) + Active/New/Retained/Reactivated KPI cards with %-change, filterable by interval (daily/weekly) and period (7/30/90 days), a stacked activity bar chart, and a CSV export of everything currently shown |
 | `/users` | admin only | Searchable, paginated, role-filterable user list, with a "Vereine" column (club names as chips, first 2 + "+N"; one batched backend `GET /admin/user-clubs` per page, column left empty if that call fails) |
 | `/users/new` | admin only | Create a user (name, email, password, role) |
 | `/users/[id]` | admin only | Role change, ban/unban, delete (runs through the backend erasure process via `DELETE /admin/users/:id`; blockers such as sole owner or legal hold are shown), active sessions + revoke, verified-status badge, manually mark as verified/unverified, resend verification email, send password-reset email |
 | `/notifications` | admin only | Labelled "Plattform-Mitteilungen an alle Nutzer" (platform operator messages, not club announcements). List of admin-authored notifications (target, DE title, deletable, created), delete per row |
 | `/notifications/new` | admin only | Create a notification: broadcast or a specific user (email search), per-language title/body (DE+EN required, any other supported language optional), "recipients can delete" toggle |
 | `/notifications/templates` | admin only | Override the per-language title/body of an automated, code-triggered notification (e.g. the welcome message sent on signup) per known key -- one field pair per supported language (`src/lib/supportedLanguages.ts`), DE+EN required, the rest optional; "Reset to default" reverts to the app's built-in text |
-| `/clubs` | admin only | "Vereine" (Wave 14 DS4): searchable, paginated list of all clubs (name, slug, storage used of quota, link to `/club-storage`), built on the backend's `GET /admin/club-storage` (the only admin route that lists clubs); a page number beyond the last page redirects to the last page. Member counts and lifecycle state need an own route (Wave 15) |
+| `/clubs` | admin only | "Vereine" (Wave 15 A1): list from backend `GET /admin/clubs` with search (name/slug) and status filter (Alle / Aktiv / Gesperrt), columns status, members (with "von <limit>" and a "Limit erreicht" badge), founded, last activity, plan tier (badge "abgelaufen" when past its end date), paging; a page number beyond the last page redirects to the last page. Loading, error and empty states (with and without filter) included. Link "Details" to `/clubs/[id]` |
+| `/clubs/[id]` | admin only | Club detail (Wave 15 A1/A2) from `GET /admin/clubs/:id`: overview (members, accounts, founded, last activity, public page state, link to `/club-storage`), linked founding application (`/club-registrations/[id]`) with register data and a manual "Im Registerportal prüfen" link (`registerCheck.portalUrl`, no automatic query), plan data, suspension history and the last 20 audit entries. "Verein sperren" / "Sperre aufheben" open a confirmation dialog (focus trap, Escape, focus return) with a mandatory internal reason (10-1000 characters) and, when suspending, an optional note shown to members (`POST /admin/clubs/:id/suspend\|unsuspend`); a suspended club shows a support banner. Plan form (tier `[a-z0-9_-]`, valid from/until, member limit, internal note) sends `PUT /admin/clubs/:id/plan`, "Tarif entfernen" sends `DELETE`. Plan is data only, no billing. Backend error codes are mapped to German texts (409 conflicts refresh the page); 404 shows the not-found page (`src/lib/adminClubs.ts` holds the tested helpers, `src/components/Dialog.tsx` the shared dialog) |
 | `/club-registrations` | admin only | Review queue of submitted club-founding applications (club, applicant, legal form, place, submitted at, status), filter Offen (pending, default) / Rückfrage / Freigegeben / Abgelehnt / Alle. The nav entry "Vereinsanträge" shows a badge with the pending count (backend `GET /admin/club-stats` -> `registrations.pending`; refetched on mount, tab focus/visibility and after a decision) |
 | `/club-registrations/[id]` | admin only | Review one application: club + register data (with cross-check hint), applicant, claimed role, private documents (authenticated fetch -> Blob download/preview, no public URL, access is audit-logged by the backend), highlighted duplicate hints, editable slug (empty = use suggestion; 422 invalid/reserved and 409 taken are shown). Actions only from `pending`: Freigeben (confirmation shows final slug, success shows club name + slug), Rückfrage (note required), Ablehnen (reason required); 409 "already decided" reloads the page. Also shows the default deletion period of the proofs per status (static text: the registration detail does not expose retention info; the actual rule lives in `/retention-runs`'s backend) and the hint that the AV-Vertrag is confirmed by the club owner after approval |
 | `/queue` | admin only | "Warteschlange": job-queue overview from backend `GET /admin/jobs/stats` -- counts queued/running/failed/dead per job type (+ totals), oldest due jobs, last error (scrubbed by the backend, no personal data), latest dead jobs with "Erneut einplanen" (`POST /admin/jobs/:id/retry`, browser call with `credentials: 'include'`, so the backend's `WEB_ORIGIN` must list this origin). Loading, error and empty states included |
@@ -198,6 +200,17 @@ Color theme lives entirely in `src/app/globals.css` (semantic tokens:
 `Dockerfile.admin` mirrors the website template's `Dockerfile.website`
 (multi-stage build off a shared `Dockerfile.base` image, port 3002 instead
 of 3001).
+
+`NEXT_PUBLIC_*` values are inlined into the client bundle **at build time**,
+and `.dockerignore` excludes `.env`, so `Dockerfile.admin` declares them as
+`ARG`s with the production values as defaults (backend
+`https://api.myverein.space`, website `https://myverein.space`, branding
+as in `.env.example`). A plain
+`docker build --network=host -f Dockerfile.admin -t registry.lpj.app/myverein/admin:<tag> .`
+is enough; override one with `--build-arg NAME=value` (e.g. staging). Keep the
+defaults in sync with `.env.example`, and never pass an empty value (it would
+override the defaults in `src/config/site.ts`). Runtime-only `ALLOWED_HOSTS`
+is a normal container env var.
 
 ## Security notes
 
