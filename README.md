@@ -312,3 +312,7 @@ created accounts are not auto-verified -- see [Known limitations](#known-limitat
 ## License
 
 See [LICENSE](./LICENSE) — reuses the same license as the rest of the suite.
+
+## CI/CD (Jenkins)
+
+`Jenkinsfile` (same flow as the website): branches `staging` and `main` build image `registry.lpj.app/myverein/admin` (`Dockerfile.admin`, build arg `NEXT_PUBLIC_BACKEND_URL`) with podman, push it to Harbor (`harbor-myverein-ci-push`) and tag `dev-<sha>` (staging) or `<sha>` (main). Only `main` deploys: the pipeline bumps the image in `kubernetes-manifests` (`myverein/overlays/prod`, credential `github-app-lpj-manifests`). The staging deploy to `overlays/test` is prepared but disabled, like in the website. The kustomization must already reference the image name.
