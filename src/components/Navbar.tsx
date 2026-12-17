@@ -6,6 +6,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import { ChevronDown, LogOut, Menu, Settings as SettingsIcon, X } from 'lucide-react';
 
 import { authClient, backendUrl } from '@/lib/auth-client';
+import { BETA_REQUESTS_CHANGED_EVENT } from '@/lib/betaRequests';
 import { REGISTRATIONS_CHANGED_EVENT } from '@/lib/clubRegistrations';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import Logo from '@/components/Logo';
@@ -16,6 +17,7 @@ const NAV_LINKS = [
     { name: 'Notifications', href: '/notifications' },
     { name: 'Vereine', href: '/clubs' },
     { name: 'Vereinsanträge', href: '/club-registrations' },
+    { name: 'Beta-Nutzer', href: '/beta-users' },
     { name: 'Warteschlange', href: '/queue' },
     { name: 'AV-Verträge', href: '/dpa' },
     { name: 'Speicher', href: '/club-storage' },
@@ -58,6 +60,41 @@ function usePendingRegistrations(): number {
     return count;
 }
 
+/**
+ * Open beta requests for the nav badge, from `GET /admin/beta-requests/count`. Same refresh
+ * triggers as the registrations badge, plus BETA_REQUESTS_CHANGED_EVENT after a decision.
+ * Best effort: on failure the previous value is kept.
+ */
+function usePendingBetaRequests(): number {
+    const [count, setCount] = useState(0);
+    useEffect(() => {
+        let cancelled = false;
+        function load() {
+            fetch(`${backendUrl}/admin/beta-requests/count`, { credentials: 'include' })
+                .then((res) => (res.ok ? (res.json() as Promise<{ data?: { pending?: number } }>) : null))
+                .then((body) => {
+                    const pending = body?.data?.pending;
+                    if (!cancelled && typeof pending === 'number') setCount(pending);
+                })
+                .catch(() => undefined);
+        }
+        function onVisibility() {
+            if (document.visibilityState === 'visible') load();
+        }
+        load();
+        document.addEventListener('visibilitychange', onVisibility);
+        window.addEventListener('focus', load);
+        window.addEventListener(BETA_REQUESTS_CHANGED_EVENT, load);
+        return () => {
+            cancelled = true;
+            document.removeEventListener('visibilitychange', onVisibility);
+            window.removeEventListener('focus', load);
+            window.removeEventListener(BETA_REQUESTS_CHANGED_EVENT, load);
+        };
+    }, []);
+    return count;
+}
+
 function PendingBadge({ count }: { count: number }) {
     if (count === 0) return null;
     return (
@@ -83,6 +120,7 @@ export function Navbar() {
     const [isMobileOpen, setIsMobileOpen] = useState(false);
     const menuRef = useRef<HTMLDivElement>(null);
     const pendingCount = usePendingRegistrations();
+    const betaPending = usePendingBetaRequests();
 
     useEffect(() => {
         function handleClickOutside(event: MouseEvent) {
@@ -123,6 +161,7 @@ export function Navbar() {
                                 >
                                     {link.name}
                                     {link.href === '/club-registrations' && <PendingBadge count={pendingCount} />}
+{link.href === '/beta-users' && <PendingBadge count={betaPending} />}
                                 </Link>
                             );
                         })}
@@ -196,6 +235,7 @@ export function Navbar() {
                             >
                                 {link.name}
                                 {link.href === '/club-registrations' && <PendingBadge count={pendingCount} />}
+{link.href === '/beta-users' && <PendingBadge count={betaPending} />}
                             </Link>
                         ))}
                         {session && (
