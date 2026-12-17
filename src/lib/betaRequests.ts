@@ -111,6 +111,10 @@ export function betaErrorText(err: unknown, action: BetaAction): string {
     switch (e?.detailsCode) {
         case 'account_exists': return 'Für diese E-Mail gibt es schon ein Konto. Prüfe es unter Nutzer und lehne die Anfrage ab, falls sie nicht nötig ist.';
         case 'beta_request_not_pending': return 'Wurde schon entschieden. Liste neu laden.';
+        case 'mail_not_configured': return 'Der Mailversand ist nicht eingerichtet. Es wurde nichts geändert.';
+        case 'beta_request_resend_cooldown': return 'Die Mail wurde gerade erst gesendet. Bitte etwa eine Minute warten.';
+        case 'beta_request_account_active': return 'Die Person hat sich schon angemeldet. Bitte auf „Passwort vergessen“ verweisen, ein neues Passwort wird nicht gesendet.';
+        case 'account_orphaned': return 'Das Konto konnte nicht sauber angelegt werden. Bitte unter Nutzer prüfen und ggf. das Entwicklungsteam informieren.';
         case 'beta_request_not_accepted': return 'Diese Anfrage ist nicht angenommen. Liste neu laden.';
     }
     if (e?.status === 401 || e?.status === 403) return 'Dafür fehlt die Berechtigung. Bitte neu anmelden.';
