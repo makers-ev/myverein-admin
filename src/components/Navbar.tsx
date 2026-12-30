@@ -22,6 +22,7 @@ const NAV_LINKS = [
     { name: 'AV-Verträge', href: '/dpa' },
     { name: 'Speicher', href: '/club-storage' },
     { name: 'Löschläufe', href: '/retention-runs' },
+    { name: 'Vereinslöschungen', href: '/club-deletions' },
 ];
 
 /**
