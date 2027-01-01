@@ -1,222 +1,614 @@
 {
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\eslint.config.mjs": {
-    "mtime": 1787084542.1585321,
+  "eslint.config.mjs": {
+    "mtime": 1797838710.5553486,
+    "seen": 1798645282.4548736,
     "ast_hash": "3d993bdc95148aa959c27d6b792fc15b",
-    "semantic_hash": "3d993bdc95148aa959c27d6b792fc15b"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\next.config.ts": {
-    "mtime": 1788978256.2702153,
-    "ast_hash": "64e6a8d83d75ac5d65e1e3691f3a52fc",
-    "semantic_hash": "64e6a8d83d75ac5d65e1e3691f3a52fc"
+  "next.config.ts": {
+    "mtime": 1797838710.5564559,
+    "seen": 1798645282.4548788,
+    "ast_hash": "fa9c72251fdfd224f66b135236ad340d",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\package.json": {
-    "mtime": 1787084534.3469274,
-    "ast_hash": "57cba298322c224015412b9385d83dc2",
-    "semantic_hash": "57cba298322c224015412b9385d83dc2"
+  "package.json": {
+    "mtime": 1797838710.5564559,
+    "seen": 1798645282.454881,
+    "ast_hash": "23d11592ab67c610ee5abbf68d312368",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\postcss.config.mjs": {
-    "mtime": 1787084545.3246121,
+  "postcss.config.mjs": {
+    "mtime": 1797838710.5564559,
+    "seen": 1798645282.4548824,
     "ast_hash": "239f3ebf717465dc636818a1a619398d",
-    "semantic_hash": "239f3ebf717465dc636818a1a619398d"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\tsconfig.json": {
-    "mtime": 1787084538.6433434,
-    "ast_hash": "ee17fd1c97c735e9f3564e3f5251f125",
-    "semantic_hash": "ee17fd1c97c735e9f3564e3f5251f125"
+  "src/app/(protected)/beta-users/BetaRequestTable.tsx": {
+    "mtime": 1797838710.5586355,
+    "seen": 1798645282.454883,
+    "ast_hash": "cf591260140a7df72f43c749a089a3f5",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\proxy.ts": {
-    "mtime": 1787084563.4495585,
-    "ast_hash": "fbf6516a9852d7f65cafcfee6e332187",
-    "semantic_hash": "fbf6516a9852d7f65cafcfee6e332187"
+  "src/app/(protected)/beta-users/error.tsx": {
+    "mtime": 1797838710.5586941,
+    "seen": 1798645282.454884,
+    "ast_hash": "a6ce5836b60547082ece4eb4e319c1fa",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\layout.tsx": {
-    "mtime": 1787154299.7846184,
-    "ast_hash": "9c84eeef273ce311ae2b45f64789bfb6",
-    "semantic_hash": "9c84eeef273ce311ae2b45f64789bfb6"
+  "src/app/(protected)/beta-users/loading.tsx": {
+    "mtime": 1797838710.5586941,
+    "seen": 1798645282.4548855,
+    "ast_hash": "ad1baa5dbfb1532435865de105bf02f1",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\not-found.tsx": {
-    "mtime": 1787219894.847462,
-    "ast_hash": "2b07885156ed55b2af5b028d26978f88",
-    "semantic_hash": "2b07885156ed55b2af5b028d26978f88"
+  "src/app/(protected)/beta-users/page.tsx": {
+    "mtime": 1797838710.5586941,
+    "seen": 1798645282.4548862,
+    "ast_hash": "73dda65dc6297c1ac281076a2fee6ccb",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\page.tsx": {
-    "mtime": 1787084677.5427196,
-    "ast_hash": "43760d4514bb482ed05c9ac710d3f3c7",
-    "semantic_hash": "43760d4514bb482ed05c9ac710d3f3c7"
+  "src/app/(protected)/club-deletions/ProposalSection.tsx": {
+    "mtime": 1798629782.6492662,
+    "seen": 1798645282.4548872,
+    "ast_hash": "090153703df1ad04183aa8eaba5d0ccf",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\layout.tsx": {
-    "mtime": 1787085962.1139214,
-    "ast_hash": "b97c44ce255eab1c8a2c42d4c59615da",
-    "semantic_hash": "b97c44ce255eab1c8a2c42d4c59615da"
+  "src/app/(protected)/club-deletions/ReasonField.tsx": {
+    "mtime": 1798629782.647717,
+    "seen": 1798645282.454888,
+    "ast_hash": "2019c0bf0d15768b3972bf312e6e072b",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\dashboard\\DashboardFilters.tsx": {
-    "mtime": 1787089653.9052315,
+  "src/app/(protected)/club-deletions/[id]/DeletionActions.tsx": {
+    "mtime": 1798629782.6506474,
+    "seen": 1798645282.454889,
+    "ast_hash": "39d6404aaa45090804c326d2efcac80d",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-deletions/[id]/error.tsx": {
+    "mtime": 1798629782.6465,
+    "seen": 1798645282.4548898,
+    "ast_hash": "1b52e6fad8de22849ca624f0e3148fb0",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-deletions/[id]/loading.tsx": {
+    "mtime": 1798629782.6447785,
+    "seen": 1798645282.4548905,
+    "ast_hash": "302813fee05f7fa7c2b151068aa0e887",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-deletions/[id]/page.tsx": {
+    "mtime": 1798629782.6519399,
+    "seen": 1798645282.4548914,
+    "ast_hash": "b3639afe6e38847a3a0bc8b4d642b8a5",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-deletions/error.tsx": {
+    "mtime": 1798629782.6401594,
+    "seen": 1798645282.4548926,
+    "ast_hash": "d2355095b84f433dcda82e10efd59a0d",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-deletions/loading.tsx": {
+    "mtime": 1798629782.6385803,
+    "seen": 1798645282.4548934,
+    "ast_hash": "1078259d0155c82cf9feaf926f1bc31b",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-deletions/page.tsx": {
+    "mtime": 1798629782.6369615,
+    "seen": 1798645282.454894,
+    "ast_hash": "f138a34f9d70a4210dadaf9ddc225926",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-registrations/[id]/RegistrationReview.tsx": {
+    "mtime": 1797838710.5587528,
+    "seen": 1798645282.4548945,
+    "ast_hash": "ad86d73e0fcffd2a8452815003a4d0dd",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-registrations/[id]/page.tsx": {
+    "mtime": 1797838710.5588474,
+    "seen": 1798645282.4548957,
+    "ast_hash": "b8592a09deec843f1307c7040a7d8336",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-registrations/page.tsx": {
+    "mtime": 1797838710.5588474,
+    "seen": 1798645282.4548965,
+    "ast_hash": "8d09d53a3ee11037529dbcbd5c28ccc1",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-storage/QuotaEditor.tsx": {
+    "mtime": 1797838710.5588474,
+    "seen": 1798645282.454897,
+    "ast_hash": "132a70110e97c55bef5dd4aca19234bb",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-storage/error.tsx": {
+    "mtime": 1797838710.5589797,
+    "seen": 1798645282.4548976,
+    "ast_hash": "86afea0199aa9bd98ccc7d6c5944bcc9",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-storage/loading.tsx": {
+    "mtime": 1797838710.5589797,
+    "seen": 1798645282.4548986,
+    "ast_hash": "f4bdd5d51a8432febd8358d9efc078ec",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/club-storage/page.tsx": {
+    "mtime": 1797838710.5589797,
+    "seen": 1798645282.4548998,
+    "ast_hash": "1ae752dced4d62081a92fb19f25b54ff",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/clubs/[id]/ClubSuspension.tsx": {
+    "mtime": 1797838710.559071,
+    "seen": 1798645282.4549005,
+    "ast_hash": "17437b7c7fdc3b42155d4b453b682221",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/clubs/[id]/PlanEditor.tsx": {
+    "mtime": 1797838710.5591204,
+    "seen": 1798645282.4549012,
+    "ast_hash": "e7aeafab93b4d3cc69b6259a90b74caa",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/clubs/[id]/error.tsx": {
+    "mtime": 1797838710.5591204,
+    "seen": 1798645282.454902,
+    "ast_hash": "9e62d8d8c59e5deb25cd52564af7e440",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/clubs/[id]/loading.tsx": {
+    "mtime": 1797838710.5591204,
+    "seen": 1798645282.454903,
+    "ast_hash": "4c661ac0ef6c63142b8566710d920266",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/clubs/[id]/page.tsx": {
+    "mtime": 1797838710.5591204,
+    "seen": 1798645282.4549036,
+    "ast_hash": "e72e5f043c4db399434379ac38be36b1",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/clubs/error.tsx": {
+    "mtime": 1797838710.5591204,
+    "seen": 1798645282.4549043,
+    "ast_hash": "61b5ccd7d43378fb0b1f4d11c9e07268",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/clubs/loading.tsx": {
+    "mtime": 1797838710.5591204,
+    "seen": 1798645282.454905,
+    "ast_hash": "49a690620af0dbaa76de8bdf98dfd7cc",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/clubs/page.tsx": {
+    "mtime": 1797838710.5591204,
+    "seen": 1798645282.4549062,
+    "ast_hash": "8449047af9d4ff65418ebab3d7e91a9b",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/dashboard/DashboardFilters.tsx": {
+    "mtime": 1797838710.5591204,
+    "seen": 1798645282.454907,
     "ast_hash": "2ad8cf1196e4879e2ffb7e592b1d475a",
-    "semantic_hash": "2ad8cf1196e4879e2ffb7e592b1d475a"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\dashboard\\ExportButton.tsx": {
-    "mtime": 1787090391.8315337,
+  "src/app/(protected)/dashboard/ExportButton.tsx": {
+    "mtime": 1797838710.559291,
+    "seen": 1798645282.4549077,
     "ast_hash": "9a9164f732212336009a3514086c36ea",
-    "semantic_hash": "9a9164f732212336009a3514086c36ea"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\dashboard\\page.tsx": {
-    "mtime": 1787153854.8666353,
-    "ast_hash": "bcb3709b36c621a4d7a9b81156cbfe36",
-    "semantic_hash": "bcb3709b36c621a4d7a9b81156cbfe36"
+  "src/app/(protected)/dashboard/page.tsx": {
+    "mtime": 1797838710.559291,
+    "seen": 1798645282.4549084,
+    "ast_hash": "a32a834d370cd1c0082fcd5c573e4f5d",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\notifications\\DeleteNotificationButton.tsx": {
-    "mtime": 1788527174.5002053,
-    "ast_hash": "c14fafebbe1d373b6daccf053e2ba3ba",
-    "semantic_hash": "c14fafebbe1d373b6daccf053e2ba3ba"
+  "src/app/(protected)/dpa/DpaForm.tsx": {
+    "mtime": 1797838710.559291,
+    "seen": 1798645282.4549088,
+    "ast_hash": "f506ddf08a60ce6b033470a86678a409",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\notifications\\page.tsx": {
-    "mtime": 1788978258.7298224,
-    "ast_hash": "0222642bf68f59743ce83ccdf50c5f93",
-    "semantic_hash": "0222642bf68f59743ce83ccdf50c5f93"
+  "src/app/(protected)/dpa/[id]/page.tsx": {
+    "mtime": 1797838710.5594234,
+    "seen": 1798645282.4549098,
+    "ast_hash": "5584247334472cd757ea4db925b4855c",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\notifications\\new\\CreateNotificationForm.tsx": {
-    "mtime": 1788978258.7272959,
-    "ast_hash": "7d3d9c8ac67262afab1e74b10206eba4",
-    "semantic_hash": "7d3d9c8ac67262afab1e74b10206eba4"
+  "src/app/(protected)/dpa/error.tsx": {
+    "mtime": 1797838710.5594234,
+    "seen": 1798645282.4549105,
+    "ast_hash": "db4aaa327a17eb7a6b674423cef764bb",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\notifications\\new\\page.tsx": {
-    "mtime": 1788527174.5031817,
-    "ast_hash": "dbf61dc689e3431276143cbef2e712be",
-    "semantic_hash": "dbf61dc689e3431276143cbef2e712be"
+  "src/app/(protected)/dpa/loading.tsx": {
+    "mtime": 1797838710.5594234,
+    "seen": 1798645282.4549112,
+    "ast_hash": "6558b2a02f2c43b9f04dc7a86a5a58c9",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\notifications\\templates\\page.tsx": {
-    "mtime": 1788978258.7348175,
-    "ast_hash": "19ea41c95e323847be668b0c8975f4ae",
-    "semantic_hash": "19ea41c95e323847be668b0c8975f4ae"
+  "src/app/(protected)/dpa/new/page.tsx": {
+    "mtime": 1797838710.5594234,
+    "seen": 1798645282.454912,
+    "ast_hash": "3b0c1df4e972768801e7e88e0d736ad2",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\notifications\\templates\\TemplateEditor.tsx": {
-    "mtime": 1788978258.73182,
-    "ast_hash": "a36268b452bf7a69535432a242346a4d",
-    "semantic_hash": "a36268b452bf7a69535432a242346a4d"
+  "src/app/(protected)/dpa/page.tsx": {
+    "mtime": 1797838710.5594234,
+    "seen": 1798645282.4549127,
+    "ast_hash": "3a993a1dec293d788d1db13caef89348",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\settings\\page.tsx": {
-    "mtime": 1787085930.1647544,
-    "ast_hash": "0964c734b0ebc872099ef39c32b6ac82",
-    "semantic_hash": "0964c734b0ebc872099ef39c32b6ac82"
+  "src/app/(protected)/layout.tsx": {
+    "mtime": 1797838710.5594234,
+    "seen": 1798645282.4549136,
+    "ast_hash": "b97c44ce255eab1c8a2c42d4c59615da",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\settings\\SettingsForm.tsx": {
-    "mtime": 1787085988.1321142,
+  "src/app/(protected)/notifications/DeleteNotificationButton.tsx": {
+    "mtime": 1797838710.5594234,
+    "seen": 1798645282.454914,
+    "ast_hash": "13a127ec67ccb4150bf38c029972ed3e",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/notifications/new/CreateNotificationForm.tsx": {
+    "mtime": 1797838710.5596256,
+    "seen": 1798645282.4549158,
+    "ast_hash": "a50cd4a962c2ca239410d51f6a9ea830",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/notifications/new/page.tsx": {
+    "mtime": 1797838710.559682,
+    "seen": 1798645282.4549167,
+    "ast_hash": "4d2c4f931e750d5b4fdc2e12bc1b9fa3",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/notifications/page.tsx": {
+    "mtime": 1797838710.559682,
+    "seen": 1798645282.4549174,
+    "ast_hash": "1564ba891af8665b8bbd747899728d3e",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/notifications/templates/TemplateEditor.tsx": {
+    "mtime": 1797838710.559682,
+    "seen": 1798645282.454918,
+    "ast_hash": "f355554be520db6b52ccdcce4158dffe",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/notifications/templates/page.tsx": {
+    "mtime": 1797838710.55979,
+    "seen": 1798645282.4549189,
+    "ast_hash": "cc4f684033494078426875dc9b0ef67c",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/queue/RetryJobButton.tsx": {
+    "mtime": 1797838710.55979,
+    "seen": 1798645282.4549196,
+    "ast_hash": "6e130254dc220c28fccda4749e6e6c69",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/queue/error.tsx": {
+    "mtime": 1797838710.559903,
+    "seen": 1798645282.4549205,
+    "ast_hash": "4f6d4da6521e1e77da2a70c5ef1a37a2",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/queue/loading.tsx": {
+    "mtime": 1797838710.559903,
+    "seen": 1798645282.4549212,
+    "ast_hash": "e46df296caae666fedcb2688c87ae433",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/queue/page.tsx": {
+    "mtime": 1797838710.559903,
+    "seen": 1798645282.454922,
+    "ast_hash": "ca22186c905c09ac9237ffbdd198fd86",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/retention-runs/error.tsx": {
+    "mtime": 1797838710.559903,
+    "seen": 1798645282.4549227,
+    "ast_hash": "1a1fd13dca4c38283addbd1ad1ce8cdd",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/retention-runs/loading.tsx": {
+    "mtime": 1797838710.5599706,
+    "seen": 1798645282.4549236,
+    "ast_hash": "e09ccdb34bf5c6997ccfd11b0e304434",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/retention-runs/page.tsx": {
+    "mtime": 1797838710.5599706,
+    "seen": 1798645282.4549243,
+    "ast_hash": "e87bce75c45402c11aa63c2a942b305a",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/settings/SettingsForm.tsx": {
+    "mtime": 1797838710.5599706,
+    "seen": 1798645282.454925,
     "ast_hash": "dcc4a607ec499ff0ca8bbd85c1e94d7b",
-    "semantic_hash": "dcc4a607ec499ff0ca8bbd85c1e94d7b"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\users\\page.tsx": {
-    "mtime": 1787090839.6626236,
-    "ast_hash": "b783f4667c7c0ad6c919ac92706fa706",
-    "semantic_hash": "b783f4667c7c0ad6c919ac92706fa706"
+  "src/app/(protected)/settings/page.tsx": {
+    "mtime": 1797838710.560056,
+    "seen": 1798645282.4549258,
+    "ast_hash": "0964c734b0ebc872099ef39c32b6ac82",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\users\\SearchBar.tsx": {
-    "mtime": 1787084712.7248354,
+  "src/app/(protected)/users/SearchBar.tsx": {
+    "mtime": 1797838710.560056,
+    "seen": 1798645282.4549265,
     "ast_hash": "7ec0c7607a12e3692873fe7765fd5f93",
-    "semantic_hash": "7ec0c7607a12e3692873fe7765fd5f93"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\users\\UserFilters.tsx": {
-    "mtime": 1787090825.2329962,
+  "src/app/(protected)/users/UserFilters.tsx": {
+    "mtime": 1797838710.5600915,
+    "seen": 1798645282.4549274,
     "ast_hash": "8052761123fb313ce848d5dc1c17b3a0",
-    "semantic_hash": "8052761123fb313ce848d5dc1c17b3a0"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\users\\new\\CreateUserForm.tsx": {
-    "mtime": 1787084746.0871935,
-    "ast_hash": "d6d51426cb49ae5a4e486b49cf5b4bf6",
-    "semantic_hash": "d6d51426cb49ae5a4e486b49cf5b4bf6"
+  "src/app/(protected)/users/[id]/UserDetail.tsx": {
+    "mtime": 1797838710.5600915,
+    "seen": 1798645282.4549282,
+    "ast_hash": "2a15857fe1a1267eae49c5629d36fb55",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\users\\new\\page.tsx": {
-    "mtime": 1787084750.222227,
-    "ast_hash": "0eb11678d65d2a3eaa898d738b5d510f",
-    "semantic_hash": "0eb11678d65d2a3eaa898d738b5d510f"
-  },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\users\\[id]\\page.tsx": {
-    "mtime": 1787085033.841661,
+  "src/app/(protected)/users/[id]/page.tsx": {
+    "mtime": 1797838710.5601768,
+    "seen": 1798645282.4549286,
     "ast_hash": "2f32f1230461e065af1200bc62dd5775",
-    "semantic_hash": "2f32f1230461e065af1200bc62dd5775"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\(protected)\\users\\[id]\\UserDetail.tsx": {
-    "mtime": 1787224557.531582,
-    "ast_hash": "51fb083042fe535289f301fc4b890d21",
-    "semantic_hash": "51fb083042fe535289f301fc4b890d21"
+  "src/app/(protected)/users/new/CreateUserForm.tsx": {
+    "mtime": 1797838710.5601768,
+    "seen": 1798645282.4549296,
+    "ast_hash": "d6d51426cb49ae5a4e486b49cf5b4bf6",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\login\\LoginForm.tsx": {
-    "mtime": 1787084665.4181962,
+  "src/app/(protected)/users/new/page.tsx": {
+    "mtime": 1797838710.5602403,
+    "seen": 1798645282.4549305,
+    "ast_hash": "0eb11678d65d2a3eaa898d738b5d510f",
+    "semantic_hash": ""
+  },
+  "src/app/(protected)/users/page.tsx": {
+    "mtime": 1797838710.5602403,
+    "seen": 1798645282.4549313,
+    "ast_hash": "678ef1a1dce75f36c4f04b33b3fc9bf6",
+    "semantic_hash": ""
+  },
+  "src/app/globals.css": {
+    "mtime": 1797838710.5602403,
+    "seen": 1798645282.454932,
+    "ast_hash": "7fca3513d9f9c3ea125d7d527174dc95",
+    "semantic_hash": ""
+  },
+  "src/app/layout.tsx": {
+    "mtime": 1797838710.5602403,
+    "seen": 1798645282.4549327,
+    "ast_hash": "9c84eeef273ce311ae2b45f64789bfb6",
+    "semantic_hash": ""
+  },
+  "src/app/login/LoginForm.tsx": {
+    "mtime": 1797838710.5602403,
+    "seen": 1798645282.4549334,
     "ast_hash": "6cf631efc6bcd662b4e02d2f00fe954b",
-    "semantic_hash": "6cf631efc6bcd662b4e02d2f00fe954b"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\app\\login\\page.tsx": {
-    "mtime": 1787084672.322602,
+  "src/app/login/page.tsx": {
+    "mtime": 1797838710.5603487,
+    "seen": 1798645282.4549346,
     "ast_hash": "bf2d834470901426b8f0b773afb6aabf",
-    "semantic_hash": "bf2d834470901426b8f0b773afb6aabf"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\components\\BarChart.tsx": {
-    "mtime": 1787151374.9969928,
+  "src/app/not-found.tsx": {
+    "mtime": 1797838710.5603487,
+    "seen": 1798645282.4549353,
+    "ast_hash": "2b07885156ed55b2af5b028d26978f88",
+    "semantic_hash": ""
+  },
+  "src/app/page.tsx": {
+    "mtime": 1797838710.5603487,
+    "seen": 1798645282.454936,
+    "ast_hash": "43760d4514bb482ed05c9ac710d3f3c7",
+    "semantic_hash": ""
+  },
+  "src/components/BarChart.tsx": {
+    "mtime": 1797838710.5603487,
+    "seen": 1798645282.4549365,
     "ast_hash": "97b503b860f671b5ca769b687a7d92da",
-    "semantic_hash": "97b503b860f671b5ca769b687a7d92da"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\components\\Footer.tsx": {
-    "mtime": 1787086934.906533,
-    "ast_hash": "7c7ad43e32a3bf5c17c42949427d41b4",
-    "semantic_hash": "7c7ad43e32a3bf5c17c42949427d41b4"
+  "src/components/Dialog.tsx": {
+    "mtime": 1797838710.560433,
+    "seen": 1798645282.4549375,
+    "ast_hash": "16a9fbc3d75f4e6e1f1e1a98a4abfe4d",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\components\\Logo.tsx": {
-    "mtime": 1787084605.2557423,
+  "src/components/Footer.tsx": {
+    "mtime": 1797838710.560433,
+    "seen": 1798645282.4549382,
+    "ast_hash": "9fbad67d9d3447d0ac9446899f929b85",
+    "semantic_hash": ""
+  },
+  "src/components/Logo.tsx": {
+    "mtime": 1797838710.560433,
+    "seen": 1798645282.4549391,
     "ast_hash": "e2319c83fb513c2848fe854398ad17e0",
-    "semantic_hash": "e2319c83fb513c2848fe854398ad17e0"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\components\\Navbar.tsx": {
-    "mtime": 1788527174.5097046,
-    "ast_hash": "629ca1d362268dc89686606cdd9c4def",
-    "semantic_hash": "629ca1d362268dc89686606cdd9c4def"
+  "src/components/Navbar.tsx": {
+    "mtime": 1798629782.6533937,
+    "seen": 1798645282.4549398,
+    "ast_hash": "93a327291952f2898f93cd3b2a1d3f8f",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\components\\ThemeProvider.tsx": {
-    "mtime": 1787084594.8949888,
+  "src/components/Pager.tsx": {
+    "mtime": 1797838710.560433,
+    "seen": 1798645282.4549406,
+    "ast_hash": "7c7773cea830d4a64f5d87864cd8beef",
+    "semantic_hash": ""
+  },
+  "src/components/ThemeProvider.tsx": {
+    "mtime": 1797838710.560433,
+    "seen": 1798645282.4549415,
     "ast_hash": "69a6f37f247e907b73e8ab711e7c64ab",
-    "semantic_hash": "69a6f37f247e907b73e8ab711e7c64ab"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\components\\ThemeToggle.tsx": {
-    "mtime": 1787084600.5425425,
+  "src/components/ThemeToggle.tsx": {
+    "mtime": 1797838710.560433,
+    "seen": 1798645282.4549422,
     "ast_hash": "1a5fae57cfcf5977951fc5a43d3aa078",
-    "semantic_hash": "1a5fae57cfcf5977951fc5a43d3aa078"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\config\\site.ts": {
-    "mtime": 1787217977.8617957,
-    "ast_hash": "b3542a4e0fdd7c73750d85c001356fea",
-    "semantic_hash": "b3542a4e0fdd7c73750d85c001356fea"
+  "src/config/site.ts": {
+    "mtime": 1797838710.560433,
+    "seen": 1798645282.454943,
+    "ast_hash": "a9a874b1f632a34957befff202171da9",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\features\\auth\\components\\TwoFactorPrompt.tsx": {
-    "mtime": 1787084648.5454607,
+  "src/features/auth/components/TwoFactorPrompt.tsx": {
+    "mtime": 1797838710.5607386,
+    "seen": 1798645282.454944,
     "ast_hash": "fbe55593f9c6d865f9ba4ab63e868c2a",
-    "semantic_hash": "fbe55593f9c6d865f9ba4ab63e868c2a"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\lib\\auth-client.ts": {
-    "mtime": 1787218651.81011,
+  "src/lib/adminApi.ts": {
+    "mtime": 1797838710.5607386,
+    "seen": 1798645282.4549446,
+    "ast_hash": "9e365c5ea8db57a5e78817854b362c17",
+    "semantic_hash": ""
+  },
+  "src/lib/adminClubs.test.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.4549453,
+    "ast_hash": "9705e7e152a3854f4d24737418326f3b",
+    "semantic_hash": ""
+  },
+  "src/lib/adminClubs.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.454946,
+    "ast_hash": "076a7723c0f59b80c2ae05c15a73abda",
+    "semantic_hash": ""
+  },
+  "src/lib/auth-client.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.4549468,
     "ast_hash": "b2e9fea89c2409e3c48e53664359d6c2",
-    "semantic_hash": "b2e9fea89c2409e3c48e53664359d6c2"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\lib\\resolveCallbackUrl.ts": {
-    "mtime": 1787084614.8018017,
+  "src/lib/betaRequests.test.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.4549475,
+    "ast_hash": "097eeb14ccf24ad32dd8331074dc01b7",
+    "semantic_hash": ""
+  },
+  "src/lib/betaRequests.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.4549484,
+    "ast_hash": "a0b2c90d4f1e49aafe99f41df7712c7e",
+    "semantic_hash": ""
+  },
+  "src/lib/clubDeletions.test.ts": {
+    "mtime": 1798629782.6551158,
+    "seen": 1798645282.4549496,
+    "ast_hash": "5b2f7eb7f1d00efd3251397dea8a315e",
+    "semantic_hash": ""
+  },
+  "src/lib/clubDeletions.ts": {
+    "mtime": 1798629723.7002046,
+    "seen": 1798645282.4549506,
+    "ast_hash": "d095bbb12a6449bff5d8525b63bbb217",
+    "semantic_hash": ""
+  },
+  "src/lib/clubRegistrations.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.4549515,
+    "ast_hash": "0380fd4d895eb0fbc72cdfb254d22e8c",
+    "semantic_hash": ""
+  },
+  "src/lib/clubStorage.test.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.4549525,
+    "ast_hash": "da0b0277c7eab9965705e92d850b3bbc",
+    "semantic_hash": ""
+  },
+  "src/lib/clubStorage.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.4549532,
+    "ast_hash": "206a6f0636fa31fbbde0cb6800230377",
+    "semantic_hash": ""
+  },
+  "src/lib/dpa.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.454954,
+    "ast_hash": "ff1041c585ce74b17fef88a7d6b486c9",
+    "semantic_hash": ""
+  },
+  "src/lib/jobQueue.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.4549549,
+    "ast_hash": "8a54e73df52fb2636a4a2fca6d674763",
+    "semantic_hash": ""
+  },
+  "src/lib/resolveCallbackUrl.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.4549556,
     "ast_hash": "4c9e677557fb4ba6d8c9e184f5115944",
-    "semantic_hash": "4c9e677557fb4ba6d8c9e184f5115944"
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\CLAUDE.md": {
-    "mtime": 1787085298.130623,
-    "ast_hash": "a740928d0fa5cd53b1003650aaf44012",
-    "semantic_hash": "a740928d0fa5cd53b1003650aaf44012"
+  "src/lib/retentionRuns.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.4549563,
+    "ast_hash": "4cc3760ffae9738e79d4a3cf845e5d3b",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\README.md": {
-    "mtime": 1788978258.724182,
-    "ast_hash": "37a1de7f1ef1ccbf34d9fb6e7cad3a6c",
-    "semantic_hash": "37a1de7f1ef1ccbf34d9fb6e7cad3a6c"
+  "src/lib/supportedLanguages.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.454957,
+    "ast_hash": "7bb6ffb095a765233a28ac869da2c91d",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\public\\lpj-its.svg": {
-    "mtime": 1787087003.0189712,
-    "ast_hash": "69d6fbc5e37c63fd5f3c51d9df0280f3",
-    "semantic_hash": "69d6fbc5e37c63fd5f3c51d9df0280f3"
+  "src/proxy.ts": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.4549577,
+    "ast_hash": "fbf6516a9852d7f65cafcfee6e332187",
+    "semantic_hash": ""
   },
-  "C:\\GitHub\\lpj-it-solutions\\mycouple\\better-auth-template-suite\\_template_better-auth-admin\\src\\lib\\supportedLanguages.ts": {
-    "mtime": 1788978258.7363298,
-    "ast_hash": "5f20862d10386c66127e3d5f5612cdc2",
-    "semantic_hash": "5f20862d10386c66127e3d5f5612cdc2"
+  "tsconfig.json": {
+    "mtime": 1797838710.560782,
+    "seen": 1798645282.4549587,
+    "ast_hash": "ee17fd1c97c735e9f3564e3f5251f125",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1797838710.5553486,
+    "seen": 1798645282.4549594,
+    "ast_hash": "e6e0d7ded921474db4e27b2d9f2aee1f",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1798629806.0980608,
+    "seen": 1798645282.4549603,
+    "ast_hash": "ade5ac7abaee284a1e33c446e050a840",
+    "semantic_hash": ""
+  },
+  "public/logo.svg": {
+    "mtime": 1797838710.5564559,
+    "seen": 1798645282.454961,
+    "ast_hash": "c43e5bce52f6ed44eff4e9edd7ca2482",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1797838710.5564559,
+    "seen": 1798645282.4549623,
+    "ast_hash": "7ccdb665b3d5a361f106ae4549bdce53",
+    "semantic_hash": ""
   }
 }
